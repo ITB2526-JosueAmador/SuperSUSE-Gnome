@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Fuerza a kitty como tu terminal por defecto
+Exec=bash -c 'sleep 3 && gsettings set org.gnome.desktop.default-applications.terminal exec kitty && gsettings set org.gnome.desktop.default-applications.terminal exec-arg "" && gsettings set org.gnome.settings-daemon.plugins.media-keys custom-keybindings "['"'"'/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom0/'"'"']" && gsettings set org.gnome.settings-daemon.plugins.media-keys.custom-keybinding:/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom0/ name "kitty" && gsettings set org.gnome.settings-daemon.plugins.media-keys.custom-keybinding:/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom0/ command "kitty" && gsettings set org.gnome.settings-daemon.plugins.media-keys.custom-keybinding:/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom0/ binding "<Ctrl><Alt>t"'
+X-GNOME-Autostart-enabled=true
+NoDisplay=true
